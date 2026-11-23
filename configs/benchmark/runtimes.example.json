@@ -1,0 +1,7 @@
+{
+  "methods": {
+    "wan": {"repo": null, "checkpoint": null, "python": null},
+    "das": {"repo": null, "checkpoint": null, "python": null},
+    "vace": {"repo": null, "checkpoint": null, "python": null}
+  }
+}

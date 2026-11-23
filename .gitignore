@@ -1,0 +1,46 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/.venv/
+/envs/
+/checkpoints/
+/weights/
+/cache/
+
+# External code and tools
+/runtime/
+/external/
+
+# Generated datasets, renders, and logs
+/datasets/
+/data/
+/outputs/
+/logs/
+/artifacts/
+*.log
+*.pid
+
+# Editor scratch files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Secrets and machine-local configuration
+.env
+.env.*
+*.pem
+*.key
+*_ssh
+id_rsa*
+id_ed25519*
+
+# Packaging and coverage output
+/build/
+/dist/
+*.egg-info/
+.coverage
+htmlcov/
