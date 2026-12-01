@@ -4,6 +4,8 @@
 
 **Physically Controllable Video Generation with Physical Scene Guidance**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.39719-B31B1B)](https://arxiv.org/abs/2611.39719)
+[![Project Page](https://img.shields.io/badge/Project-Page-0E9F8E)](https://scenario-video.github.io/)
 [![Pipeline](https://img.shields.io/badge/Pipeline-SCENARIO--Data-2874A6)](https://github.com/Hammour-steak/SCENARIO-Data)
 [![Benchmark](https://img.shields.io/badge/Benchmark-180%20videos-138D75)](https://github.com/Hammour-steak/SCENARIO-Data/tree/main/benchmark)
 [![Weights](https://img.shields.io/badge/Hugging%20Face-Weights-FFD21E)](https://huggingface.co/Hammour/SCENARIO)
@@ -165,4 +167,16 @@ tools/
   benchmark/             Benchmark runner, baselines and metrics
   evaluation/            Object tracking for the sweep score
 tests/                   Tests, run with python -m pytest -q
+```
+
+## Citation
+
+```bibtex
+@article{yue2026scenario,
+  title   = {SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance},
+  author  = {Yue, Conghan and Chen, Yuanjie and Fan, Songlin and Han, Yue and
+             Zhang, WeiYao and Luo, Chenchi and Chen, Zhineng},
+  journal = {arXiv preprint arXiv:2611.39719},
+  year    = {2026}
+}
 ```
